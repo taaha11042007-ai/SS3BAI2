@@ -1,0 +1,17 @@
+CREATE DATABASE  ss03_bai02;
+USE ss03_bai02;
+
+
+CREATE TABLE SHIPPERS (
+    ShipperID INT PRIMARY KEY AUTO_INCREMENT,
+    ShipperName VARCHAR(255),
+    Phone VARCHAR(20)
+);
+
+INSERT INTO SHIPPERS (ShipperName, Phone)
+VALUES ('Giao Hàng Nhanh', '0901234567');
+
+INSERT INTO SHIPPERS (ShipperName, Phone)
+VALUES ('Viettel Post', '0912345678');
+
+SELECT * FROM SHIPPERS;
